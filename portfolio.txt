@@ -1,0 +1,3 @@
+AAPL - 5 shares - 900
+TSLA - 2 shares - 500
+GOOG - 3 shares - 450
